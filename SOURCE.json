@@ -1,12 +1,12 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "163f0a6fede9453d30919ddec979cb8279b60cdd",
+  "source_commit": "28f0038adf3889833f1eb13725417e7721bb56ae",
   "uncommitted_source": false,
   "skills": [
     {
       "name": "find-event-tickets",
       "source_path": "skills/find-event-tickets/SKILL.md",
-      "sha256": "251696faf6eaa8265d2d3a705800b52318eeaab5e0be356a23506b3d605ab44b"
+      "sha256": "8f1c88303ab6e220aa79f8ab3abdf9f697a40c2af57d1835476b92cdb584fd0c"
     }
   ]
 }

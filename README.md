@@ -31,7 +31,7 @@ current project by default. Choose the supported agent in the CLI. See the [Skil
 
 | Skill | When to use it |
 | --- | --- |
-| [`find-event-tickets`](skills/find-event-tickets/SKILL.md) | Find Ticket Fairy events, choose tickets, and help a buyer pay through supported agent checkout or browser checkout. |
+| [`find-event-tickets`](skills/find-event-tickets/SKILL.md) | Find Ticket Fairy events, choose tickets, help a buyer pay through supported agent checkout or browser checkout, compare nearby hotels and check travel booking status. |
 
 ## Authority and recovery
 
